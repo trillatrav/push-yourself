@@ -1,0 +1,66 @@
+{
+  "civil-rights": [
+    { "text": "Spend lunch money at a Black-owned business near you this week. Delicious solidarity.", "label": "Buy local" },
+    { "text": "Look up your local NAACP branch and see what's on their calendar. Lurking counts as step one.", "label": "Find a branch", "url": "https://naacp.org/find-local-unit" }
+  ],
+  "voting": [
+    { "text": "Take 90 seconds to check that your voter registration is still current. Future you says thanks.", "label": "Check registration", "url": "https://www.vote.org/am-i-registered-to-vote/" },
+    { "text": "Sign up to be a poll worker next election. Free snacks, real impact, deep respect from strangers.", "label": "Be a poll worker", "url": "https://www.eac.gov/help-america-vote" }
+  ],
+  "democracy": [
+    { "text": "Find out when your city council meets next. Showing up once makes you scarier than 1,000 angry posts.", "label": "Get involved" },
+    { "text": "Email one local official about something you care about. Three sentences. They count these.", "label": "Contact officials", "url": "https://www.usa.gov/elected-officials" }
+  ],
+  "labor": [
+    { "text": "Tip like Frances Perkins is watching. Then thank the person doing the job nobody notices.", "label": "Be a regular" },
+    { "text": "Buy something this week from a local business instead of the big box. Same stuff, better karma.", "label": "Buy local" }
+  ],
+  "immigrant": [
+    { "text": "Volunteer an hour helping someone practice English or prep for a citizenship test. Libraries often need tutors.", "label": "Find a tutoring gig", "url": "https://www.idealist.org/en/volunteer?q=ESL%20tutor" },
+    { "text": "Eat at an immigrant-owned restaurant you've never tried. Order the thing you can't pronounce.", "label": "Buy local" }
+  ],
+  "lgbtq": [
+    { "text": "Find your nearest LGBTQ+ community center and see what volunteers they need. Many run on pure volunteer power.", "label": "Find a center", "url": "https://www.lgbtcenters.org" },
+    { "text": "Consider a small donation to an LGBTQ+ youth organization. Check its rating on Charity Navigator first.", "label": "Research orgs", "url": "https://www.charitynavigator.org" }
+  ],
+  "women": [
+    { "text": "Buy something from a woman-owned local business this week. Bonus points if you leave a review.", "label": "Buy local" },
+    { "text": "Look up a local women's shelter and ask what they actually need. Spoiler: it's usually not what you'd guess.", "label": "Find volunteer gigs", "url": "https://www.idealist.org/en/volunteer?q=women" }
+  ],
+  "human-rights": [
+    { "text": "Pick one human rights org and check its rating on Charity Navigator. Knowledge first, generosity second.", "label": "Research orgs", "url": "https://www.charitynavigator.org" }
+  ],
+  "global": [
+    { "text": "Read one news story from a country you couldn't find on a map. Then find it on a map.", "label": "Stay curious" }
+  ],
+  "education": [
+    { "text": "Ask a local teacher what their classroom actually needs. Then cover one item on the list.", "label": "Help a classroom", "url": "https://www.donorschoose.org" },
+    { "text": "Sign up to read with kids at your library or a local school. One hour, many tiny fans.", "label": "Find volunteer gigs", "url": "https://www.idealist.org/en/volunteer?q=tutor" }
+  ],
+  "disability": [
+    { "text": "Notice one spot in your town that's hard to get into with a wheelchair. Report it to the city. That's how fixes start.", "label": "Speak up" },
+    { "text": "Look for a local disability rights org or independent living center that needs volunteers.", "label": "Find volunteer gigs", "url": "https://www.idealist.org/en/volunteer?q=disability" }
+  ],
+  "youth": [
+    { "text": "Mentor a kid for an hour a week. Somebody's future freshman needs a plan.", "label": "Find mentoring gigs", "url": "https://www.idealist.org/en/volunteer?q=mentor" }
+  ],
+  "arts": [
+    { "text": "Buy a ticket to a local show or a print from a local artist. Art is a terrible business and a great cause.", "label": "Buy local" }
+  ],
+  "environment": [
+    { "text": "Join (or start) a local cleanup this month. Trash pickup is cardio with moral superiority.", "label": "Find a cleanup", "url": "https://www.idealist.org/en/volunteer?q=cleanup" },
+    { "text": "Shop the farmers market this week. Fewer trucks, fresher tomatoes, smugger you.", "label": "Buy local" }
+  ],
+  "transit": [
+    { "text": "Take the bus, bike or walk for one errand this week. Bonus: you'll overhear amazing conversations.", "label": "Try it" }
+  ],
+  "love": [
+    { "text": "Text someone you love something specific you appreciate about them. Courts can't make you, but you should.", "label": "Send it" }
+  ],
+  "protest": [
+    { "text": "Find a peaceful local event for a cause you care about and just go. Bring a friend and a snack.", "label": "Show up" }
+  ],
+  "default": [
+    { "text": "Give one hour this month to a cause you care about. Pick it today so future you can't weasel out.", "label": "Find volunteer gigs", "url": "https://www.idealist.org/en/volunteer" }
+  ]
+}

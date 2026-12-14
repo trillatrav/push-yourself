@@ -1,0 +1,31 @@
+{
+  "server": "https://ntfy.sh",
+  "prefix": "pushyourself-bf1s6",
+  "mode": "simple",
+
+  "simple": {
+    "channel": "pushyourself-bf1s6",
+    "every_days": 3,
+    "start_date": "2026-12-15",
+    "hour": 9,
+    "zone": "America/Chicago",
+    "action_rate": 0.35
+  },
+
+  "picker": {
+    "timezones": {
+      "et": { "label": "Eastern", "zone": "America/New_York" },
+      "ct": { "label": "Central", "zone": "America/Chicago" },
+      "mt": { "label": "Mountain", "zone": "America/Denver" },
+      "az": { "label": "Arizona", "zone": "America/Phoenix" },
+      "pt": { "label": "Pacific", "zone": "America/Los_Angeles" }
+    },
+    "hours": [7, 8, 12, 18],
+    "action_rate": {
+      "daily": 0.25,
+      "weekly": 0.4,
+      "monthly": 1.0,
+      "annual": 1.0
+    }
+  }
+}

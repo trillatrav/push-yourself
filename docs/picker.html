@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Push Yourself</title>
+<meta name="claude:search" content="A sign-up page for Push Yourself, free 'this day in history' phone notifications about lesser-known moments of social progress. Visitors choose how often (daily, weekly, monthly or yearly), a time and a time zone, then get a channel name to paste into the free ntfy app. Warm off-white page with an example notification card.">
+<style>
+  :root {
+    --ink: #1d1b19; --muted: #6b655e; --paper: #faf7f2; --card: #ffffff;
+    --line: #e6e0d6; --accent: #d9480f; --accent-soft: #fff1e8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 560px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 40px; line-height: 1.1; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h1 span { color: var(--accent); }
+  .lede { color: var(--muted); margin: 0 0 28px; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 32px 0 12px; }
+
+  .phone {
+    background: rgba(255,255,255,0.85); border: 1px solid var(--line); border-radius: 18px;
+    padding: 14px 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); font-size: 15px;
+  }
+  .phone .app { font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; }
+  .phone strong { display: block; margin: 4px 0 2px; }
+  .phone .push { margin-top: 8px; }
+  .phone .btns { display: flex; gap: 8px; margin-top: 10px; }
+  .phone .btns span { font-size: 13px; border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; }
+
+  .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .choice input { position: absolute; opacity: 0; }
+  .choice label {
+    display: block; height: 100%; cursor: pointer; background: var(--card);
+    border: 2px solid var(--line); border-radius: 12px; padding: 12px 14px;
+  }
+  .choice label b { display: block; }
+  .choice label small { color: var(--muted); }
+  .choice input:checked + label { border-color: var(--accent); background: var(--accent-soft); }
+  .choice input:focus-visible + label { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .row.three { grid-template-columns: 1fr 1fr 1fr; }
+  .field label { display: block; font-size: 14px; color: var(--muted); margin-bottom: 4px; }
+  select {
+    width: 100%; font: inherit; padding: 10px 12px; border-radius: 10px;
+    border: 2px solid var(--line); background: var(--card); color: var(--ink);
+  }
+  [hidden] { display: none !important; }
+
+  .result { background: var(--ink); color: #fff; border-radius: 16px; padding: 20px; margin-top: 24px; }
+  .result p { margin: 0 0 8px; color: #cfc8bf; font-size: 15px; }
+  .topic { display: flex; gap: 8px; align-items: center; }
+  .topic code {
+    flex: 1; font-size: 15px; background: #2e2b28; padding: 10px 12px; border-radius: 8px;
+    overflow-wrap: anywhere; color: #fff;
+  }
+  button {
+    font: inherit; font-weight: 600; cursor: pointer; border: 0; border-radius: 8px;
+    padding: 10px 14px; background: var(--accent); color: #fff;
+  }
+
+  ol.steps { padding-left: 22px; margin: 0; }
+  ol.steps li { margin-bottom: 12px; }
+  ol.steps a { color: var(--accent); font-weight: 600; }
+  .fine { font-size: 14px; color: var(--muted); margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Push <span>Yourself</span></h1>
+  <p class="lede">A tiny dose of history's best troublemakers, delivered to your phone. Every so often, a nudge to go make some trouble of your own. Good trouble. Local trouble.</p>
+
+  <div class="phone" aria-label="Example notification">
+    <div class="app"><span>✊ ntfy · Push Yourself</span><span>8:00 AM</span></div>
+    <strong>On this day in 1955</strong>
+    Nine months before Rosa Parks, 15-year-old Claudette Colvin refused to give up her Montgomery bus seat. Organizers thought a teenager was too risky a face for the movement. She became a plaintiff in the case that ended Alabama's bus segregation anyway.
+    <div class="push">👉 Your push: Mentor a kid for an hour a week. Somebody's future freshman needs a plan.</div>
+    <div class="btns"><span>Read the story</span><span>Find mentoring gigs</span></div>
+  </div>
+
+  <form id="picker">
+    <h2>How often?</h2>
+    <div class="choices">
+      <div class="choice"><input type="radio" name="cadence" id="c-daily" value="daily" checked>
+        <label for="c-daily"><b>Daily</b><small>Coffee and courage</small></label></div>
+      <div class="choice"><input type="radio" name="cadence" id="c-weekly" value="weekly">
+        <label for="c-weekly"><b>Weekly</b><small>On a day you pick</small></label></div>
+      <div class="choice"><input type="radio" name="cadence" id="c-monthly" value="monthly">
+        <label for="c-monthly"><b>Monthly</b><small>The 1st of each month</small></label></div>
+      <div class="choice"><input type="radio" name="cadence" id="c-annual" value="annual">
+        <label for="c-annual"><b>Once a year</b><small>New Year's Day kickoff</small></label></div>
+    </div>
+
+    <h2>When?</h2>
+    <div class="row" id="when-row">
+      <div class="field" id="day-field" hidden>
+        <label for="day">Day</label>
+        <select id="day">
+          <option value="mon">Monday</option><option value="tue">Tuesday</option>
+          <option value="wed">Wednesday</option><option value="thu">Thursday</option>
+          <option value="fri">Friday</option><option value="sat">Saturday</option>
+          <option value="sun" selected>Sunday</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="hour">Time</label>
+        <select id="hour"></select>
+      </div>
+      <div class="field">
+        <label for="tz">Time zone</label>
+        <select id="tz"></select>
+      </div>
+    </div>
+  </form>
+
+  <div class="result" aria-live="polite">
+    <p>Your channel:</p>
+    <div class="topic"><code id="topic">…</code><button type="button" id="copy">Copy</button></div>
+  </div>
+
+  <h2>Join in 60 seconds</h2>
+  <ol class="steps">
+    <li>Install the free <b>ntfy</b> app: <a href="https://apps.apple.com/us/app/ntfy/id1625396347">iPhone</a> or <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy">Android</a>. No account needed.</li>
+    <li>Open it, allow notifications, and tap <b>+</b> to add a subscription.</li>
+    <li>Paste your channel name from above and tap <b>Subscribe</b>. Leave the server setting as is.</li>
+    <li>That's it. Want to change how often? Unsubscribe, come back here, and pick a new channel.</li>
+  </ol>
+
+  <p class="fine">Push Yourself is a free experiment for friends. It doesn't collect your name, email or anything else: ntfy just delivers to whoever subscribes to a channel. Deliveries can arrive a few minutes after the hour. Feedback, story ideas and corrections are very welcome.</p>
+</main>
+
+<script>
+(async function () {
+  const config = await fetch("config.json").then(r => r.json());
+  const $ = id => document.getElementById(id);
+  const fmtHour = h => (h % 12 || 12) + (h < 12 ? " AM" : " PM");
+
+  $("hour").innerHTML = config.picker.hours
+    .map(h => `<option value="${h}"${h === 8 ? " selected" : ""}>${fmtHour(h)}</option>`).join("");
+  $("tz").innerHTML = Object.entries(config.picker.timezones)
+    .map(([code, tz]) => `<option value="${code}"${code === "ct" ? " selected" : ""}>${tz.label}</option>`).join("");
+
+  function update() {
+    const cadence = document.querySelector("input[name=cadence]:checked").value;
+    const weekly = cadence === "weekly";
+    $("day-field").hidden = !weekly;
+    $("when-row").className = weekly ? "row three" : "row";
+    const parts = [config.prefix, cadence];
+    if (weekly) parts.push($("day").value);
+    parts.push($("tz").value, String($("hour").value).padStart(2, "0"));
+    $("topic").textContent = parts.join("-");
+  }
+
+  $("picker").addEventListener("change", update);
+  $("copy").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText($("topic").textContent);
+      $("copy").textContent = "Copied!";
+    } catch (e) {
+      getSelection().selectAllChildren($("topic"));
+      $("copy").textContent = "Selected: copy it";
+    }
+    setTimeout(() => ($("copy").textContent = "Copy"), 1500);
+  });
+  update();
+})();
+</script>
+</body>
+</html>
