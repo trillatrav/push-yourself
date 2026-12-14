@@ -27,6 +27,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 import urllib.request
@@ -185,21 +186,31 @@ def pick_simple(day, stories, simple):
 
 # ── Writing the message ────────────────────────────────────────────────
 
-def pick_action(day, story, kind, cadence, actions):
-    if story.get("annual_action") and (cadence == "annual" or (cadence == "simple" and kind != "archive")):
-        return story["annual_action"]
-    pool = []
-    for tag in story.get("tags", []):
-        pool.extend(actions.get(tag, []))
-    pool = pool or actions["default"]
-    return pool[stable_int(day, story["id"], "action") % len(pool)]
-
-
 def wants_action(day, cadence, rate):
     return rate >= 1 or (stable_int(day, cadence, "roll") % 100) < rate * 100
 
 
-def compose(day, story, kind, cadence, rate, actions, force_action=False):
+def site_url(config):
+    """Where the story page lives: GitHub Pages for this repository, unless set in config."""
+    if config.get("site_url"):
+        return config["site_url"].rstrip("/") + "/"
+    repo = os.environ.get("GITHUB_REPOSITORY")  # "owner/name", set by GitHub Actions
+    if repo:
+        owner, name = repo.split("/", 1)
+        return f"https://{owner.lower()}.github.io/{name}/"
+    return None
+
+
+def teaser(text, short=90):
+    """The first sentence, or the first two if the first is short."""
+    parts = re.split(r"(?<=[.!?])\s+", text.strip())
+    hook = parts[0]
+    if len(hook) < short and len(parts) > 1:
+        hook += " " + parts[1]
+    return hook
+
+
+def compose(day, story, kind, cadence, rate, config, force_action=False):
     sd = story_date(story)
     when = f"{sd:%B} {sd.day}, {sd.year}"
     title = {
@@ -210,19 +221,25 @@ def compose(day, story, kind, cadence, rate, actions, force_action=False):
     if cadence == "annual":
         title = f"Happy New Year! {title}"
 
-    message = story["story"]
-    buttons = [{"action": "view", "label": "Read the story", "url": story["link"]}]
-    tags = ["scroll"]
-
     new_year = cadence == "simple" and kind != "archive" and story.get("annual_action")
-    if force_action or new_year or wants_action(day, cadence, rate):
-        action = pick_action(day, story, kind, cadence, actions)
-        message += f"\n\n👉 Your push: {action['text']}"
-        tags = ["raised_fist"]
-        if action.get("url"):
-            buttons.append({"action": "view", "label": action["label"], "url": action["url"]})
+    push = bool(force_action or new_year or wants_action(day, cadence, rate))
 
-    return {"title": title, "message": message, "tags": tags, "click": story["link"], "actions": buttons}
+    site = site_url(config)
+    if site:
+        page = f"{site}story.html#{'push-' if push else ''}{story['id']}"
+        tap = "👉 Tap for the full story and today's push." if push else "👉 Tap to read the whole story."
+        message = f"{teaser(story['story'])}\n\n{tap}"
+    else:  # no story page available (e.g. a local run): send the whole story
+        page = story["link"]
+        message = story["story"]
+
+    return {
+        "title": title,
+        "message": message,
+        "tags": ["raised_fist"] if push else ["scroll"],
+        "click": page,
+        "actions": [{"action": "view", "label": "Open story", "url": page}],
+    }
 
 
 # ── What's due this hour ──────────────────────────────────────────────
@@ -233,7 +250,7 @@ def due_simple(now_utc, config, stories, actions):
     if local.hour != simple["hour"] or not is_send_day(local.date(), simple):
         return
     story, kind = pick_simple(local.date(), stories, simple)
-    yield simple["channel"], compose(local.date(), story, kind, "simple", simple["action_rate"], actions)
+    yield simple["channel"], compose(local.date(), story, kind, "simple", simple["action_rate"], config)
 
 
 def due_cadences(local_day):
@@ -256,7 +273,7 @@ def due_picker(now_utc, config, stories, actions):
         for cadence in due_cadences(day):
             base = cadence.split("-")[0]
             topic = f"{config['prefix']}-{cadence}-{tz_code}-{local.hour:02d}"
-            yield topic, compose(day, story, kind, base, picker["action_rate"][base], actions)
+            yield topic, compose(day, story, kind, base, picker["action_rate"][base], config)
 
 
 # ── Sending and showing ───────────────────────────────────────────────
@@ -313,19 +330,19 @@ def main():
         if simple_mode:
             story, kind = pick_simple(d, stories, simple)
             note = "" if is_send_day(d, simple) else "  (not a send day)"
-            show(f"{simple['channel']} on {d}{note}", compose(d, story, kind, "simple", simple["action_rate"], actions))
+            show(f"{simple['channel']} on {d}{note}", compose(d, story, kind, "simple", simple["action_rate"], config))
         else:
             story, kind = pick_story(d, stories)
             for cadence in ("daily", "weekly", "monthly", "annual"):
                 rate = config["picker"]["action_rate"][cadence]
-                show(f"{cadence} on {d}", compose(d, story, kind, cadence, rate, actions))
+                show(f"{cadence} on {d}", compose(d, story, kind, cadence, rate, config))
         return
 
     if args.test:
         d = date.fromisoformat(args.date) if args.date else date.today()
         story, kind = pick_simple(d, stories, simple) if simple_mode else pick_story(d, stories)
         topic = f"{config['prefix']}-test"
-        payload = compose(d, story, kind, "simple", simple["action_rate"], actions, force_action=args.with_action)
+        payload = compose(d, story, kind, "simple", simple["action_rate"], config, force_action=args.with_action)
         show(topic, payload)
         if not args.dry_run:
             print("sent:", publish(config, topic, payload))
