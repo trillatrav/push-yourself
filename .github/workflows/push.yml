@@ -1,0 +1,37 @@
+name: Push Yourself
+
+on:
+  schedule:
+    # Every hour at :07 (GitHub's top-of-the-hour queue is busiest).
+    # send.py decides whether anything is due.
+    - cron: "7 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "What to run"
+        type: choice
+        default: test
+        options:
+          - test          # send today's story to <prefix>-test
+          - test-action   # same, with a "Your push" line
+          - hourly        # run the normal hourly send right now
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send notifications
+        env:
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          MODE: ${{ github.event.inputs.mode || 'hourly' }}
+        run: |
+          case "$MODE" in
+            test)        python send.py --test ;;
+            test-action) python send.py --test --with-action ;;
+            *)           python send.py ;;
+          esac
