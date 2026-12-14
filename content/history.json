@@ -381,5 +381,55 @@
     "link": "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
     "topic": "Montgomery bus boycott",
     "checked": false
+  },
+  {
+    "id": "christmas-carol",
+    "date": "1843-12-19",
+    "story": "Charles Dickens published A Christmas Carol, written in about six weeks after a government report on child labor left him furious. He'd planned to write a pamphlet about it, then decided a ghost story would hit harder. He was right: it's still shaming misers 180 years later. Sometimes the best protest is a better story.",
+    "tags": [
+      "labor",
+      "youth",
+      "arts"
+    ],
+    "link": "https://en.wikipedia.org/wiki/A_Christmas_Carol",
+    "topic": "A Christmas Carol Dickens",
+    "checked": false
+  },
+  {
+    "id": "christmas-truce",
+    "date": "1914-12-24",
+    "story": "On Christmas Eve 1914, British and German soldiers along parts of the Western Front stopped shooting and started singing carols across no-man's-land. By Christmas Day they were swapping cigarettes and buttons, and a few even kicked a ball around. Their commanders made sure it never happened on that scale again. Turns out peace is contagious, which is exactly why some people find it inconvenient. Be the one who calls the truce at dinner this year.",
+    "tags": [
+      "global",
+      "human-rights"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Christmas_truce",
+    "topic": "Christmas truce 1914",
+    "checked": false
+  },
+  {
+    "id": "panama-canal-handover",
+    "date": "1999-12-31",
+    "story": "At noon on the last day of the millennium, the United States handed the Panama Canal to Panama, right on schedule. The deal was signed in 1977 after years of Panamanian protest, including 1964 riots that began when students tried to raise their flag in the US-run Canal Zone. It took 22 years to keep that promise, and it got kept. A deadline is just a promise with a date on it.",
+    "tags": [
+      "global",
+      "democracy"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Torrijos%E2%80%93Carter_Treaties",
+    "topic": "Panama Canal transfer 1999",
+    "checked": false
+  },
+  {
+    "id": "four-freedoms",
+    "date": "1941-01-06",
+    "story": "FDR's State of the Union named four freedoms everyone on Earth deserves: freedom of speech, of worship, from want and from fear. Norman Rockwell painted them, and the paintings toured the country raising over $130 million in war bonds. Eleanor Roosevelt later helped write the same ideas into the Universal Declaration of Human Rights. A short list beats a long speech.",
+    "tags": [
+      "human-rights",
+      "democracy",
+      "arts"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Four_Freedoms",
+    "topic": "Four Freedoms Roosevelt",
+    "checked": false
   }
 ]
