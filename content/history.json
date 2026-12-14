@@ -3,257 +3,383 @@
     "id": "emancipation-proclamation",
     "date": "1863-01-01",
     "story": "Lincoln's Emancipation Proclamation took effect. The night before, people packed churches to wait for midnight together, a tradition still called Watch Night. New year, new freedom, plenty of unfinished business. Which is where you come in.",
-    "tags": ["civil-rights"],
+    "tags": [
+      "civil-rights"
+    ],
     "link": "https://en.wikipedia.org/wiki/Emancipation_Proclamation",
-    "annual_action": { "text": "Pick one cause for the year and give it one hour a month. That's 12 hours. You've binge-watched worse.", "label": "Find a cause", "url": "https://www.idealist.org/en/volunteer" },
+    "topic": "Emancipation Proclamation",
+    "annual_action": {
+      "text": "Pick one cause for the year and give it one hour a month. That's 12 hours. You've binge-watched worse.",
+      "label": "Find a cause",
+      "url": "https://www.idealist.org/en/volunteer"
+    },
     "checked": false
   },
   {
     "id": "24th-amendment",
     "date": "1964-01-23",
     "story": "The 24th Amendment banned poll taxes in federal elections. Translation: the government could no longer charge you a cover fee to vote. Wild that it took until 1964. Wilder that people had to fight that hard for it.",
-    "tags": ["voting"],
+    "tags": [
+      "voting"
+    ],
     "link": "https://en.wikipedia.org/wiki/Twenty-fourth_Amendment_to_the_United_States_Constitution",
+    "topic": "Twenty-fourth Amendment poll tax",
     "checked": false
   },
   {
     "id": "greensboro-sit-in",
     "date": "1960-02-01",
     "story": "Four college freshmen sat down at a Woolworth's lunch counter in Greensboro and ordered coffee. They didn't get served. So they came back the next day, with friends. Within weeks, sit-ins had spread across the South. Never underestimate a freshman with a plan.",
-    "tags": ["civil-rights", "youth"],
+    "tags": [
+      "civil-rights",
+      "youth"
+    ],
     "link": "https://en.wikipedia.org/wiki/Greensboro_sit-ins",
+    "topic": "Greensboro sit-in",
     "checked": false
   },
   {
     "id": "15th-amendment",
     "date": "1870-02-03",
     "story": "The 15th Amendment was ratified, barring states from denying the vote based on race. Later that same month, Hiram Revels of Mississippi was sworn in as the first Black U.S. senator. Progress rarely waits politely for the paperwork to dry.",
-    "tags": ["voting", "civil-rights"],
+    "tags": [
+      "voting",
+      "civil-rights"
+    ],
     "link": "https://en.wikipedia.org/wiki/Fifteenth_Amendment_to_the_United_States_Constitution",
+    "topic": "Fifteenth Amendment",
     "checked": false
   },
   {
     "id": "mandela-released",
     "date": "1990-02-11",
     "story": "Nelson Mandela walked out of prison after 27 years. He'd spent them studying law, learning Afrikaans to understand his jailers, and turning down release offers that came with strings. Four years later, he was president. Patience, but make it strategic.",
-    "tags": ["human-rights", "global"],
+    "tags": [
+      "human-rights",
+      "global"
+    ],
     "link": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "topic": "Nelson Mandela",
     "checked": false
   },
   {
     "id": "mendez-v-westminster",
     "date": "1946-02-18",
     "story": "A federal judge ruled for the Mendez family, whose kids had been shipped off to a separate 'Mexican school' in California. It landed eight years before Brown v. Board, and a lawyer named Thurgood Marshall filed a brief on the appeal. Consider it a practice round.",
-    "tags": ["education", "immigrant"],
+    "tags": [
+      "education",
+      "immigrant"
+    ],
     "link": "https://en.wikipedia.org/wiki/Mendez_v._Westminster",
+    "topic": "Mendez v. Westminster",
     "checked": false
   },
   {
     "id": "claudette-colvin",
     "date": "1955-03-02",
     "story": "Nine months before Rosa Parks, 15-year-old Claudette Colvin refused to give up her Montgomery bus seat. Organizers thought a teenager was too risky a face for the movement. She became a plaintiff in Browder v. Gayle anyway, the case that actually ended Alabama's bus segregation.",
-    "tags": ["civil-rights", "youth", "transit"],
+    "tags": [
+      "civil-rights",
+      "youth",
+      "transit"
+    ],
     "link": "https://en.wikipedia.org/wiki/Claudette_Colvin",
+    "topic": "Claudette Colvin",
     "checked": false
   },
   {
     "id": "capitol-crawl",
     "date": "1990-03-12",
     "story": "Dozens of disability activists left their wheelchairs and crutches at the bottom of the U.S. Capitol steps and crawled to the top to demand the Americans with Disabilities Act. Eight-year-old Jennifer Keelan was one of them. That July, the ADA was law.",
-    "tags": ["disability", "youth"],
+    "tags": [
+      "disability",
+      "youth"
+    ],
     "link": "https://en.wikipedia.org/wiki/Capitol_Crawl",
+    "topic": "Capitol Crawl Americans with Disabilities Act",
     "checked": false
   },
   {
     "id": "salt-march",
     "date": "1930-03-12",
     "story": "Gandhi set out to walk about 240 miles to the sea to make salt, which was illegal under British rule. A protest about seasoning sounds small. That was the genius: everyone understood it, and anyone could break the law with a pinch.",
-    "tags": ["global", "protest"],
+    "tags": [
+      "global",
+      "protest"
+    ],
     "link": "https://en.wikipedia.org/wiki/Salt_March",
+    "topic": "Gandhi Salt March",
     "checked": false
   },
   {
     "id": "triangle-fire",
     "date": "1911-03-25",
     "story": "The Triangle Shirtwaist Factory fire killed 146 garment workers in New York, many trapped behind locked doors. Frances Perkins watched from the street. She went on to become the first woman in a U.S. cabinet and helped write the labor rules behind your weekend. She never forgot that day.",
-    "tags": ["labor"],
+    "tags": [
+      "labor"
+    ],
     "link": "https://en.wikipedia.org/wiki/Triangle_Shirtwaist_Factory_fire",
+    "topic": "Triangle Shirtwaist Factory fire",
     "checked": false
   },
   {
     "id": "section-504-sit-in",
     "date": "1977-04-05",
     "story": "Disability activists occupied a federal building in San Francisco to make the government enforce Section 504. They stayed for nearly a month. The Black Panthers brought them hot meals. The regulations got signed. Never bet against people who packed for the long haul.",
-    "tags": ["disability"],
+    "tags": [
+      "disability"
+    ],
     "link": "https://en.wikipedia.org/wiki/504_Sit-in",
+    "topic": "Section 504 sit-in",
     "checked": false
   },
   {
     "id": "marian-anderson",
     "date": "1939-04-09",
     "story": "Denied a stage at Constitution Hall because she was Black, singer Marian Anderson performed on the steps of the Lincoln Memorial instead, for about 75,000 people. Eleanor Roosevelt quit the group that had blocked her. Closing that door turned out to be a terrible venue strategy.",
-    "tags": ["arts", "civil-rights"],
+    "tags": [
+      "arts",
+      "civil-rights"
+    ],
     "link": "https://en.wikipedia.org/wiki/Marian_Anderson",
+    "topic": "Marian Anderson Lincoln Memorial",
     "checked": false
   },
   {
     "id": "julius-sip-in",
     "date": "1966-04-21",
     "story": "A few Mattachine Society members walked into Julius' bar in New York, announced they were gay, and asked for a drink, which bars could be punished for serving. The bartender covered the glass with his hand. A photographer got the shot. The rule didn't survive the attention.",
-    "tags": ["lgbtq"],
+    "tags": [
+      "lgbtq"
+    ],
     "link": "https://en.wikipedia.org/wiki/Mattachine_Society",
+    "topic": "Mattachine Society sip-in",
     "checked": false
   },
   {
     "id": "first-earth-day",
     "date": "1970-04-22",
     "story": "Around 20 million Americans turned out for the first Earth Day. The organizers cunningly picked a date between spring break and finals, when college students would actually be on campus and itching for a reason to skip class.",
-    "tags": ["environment", "youth"],
+    "tags": [
+      "environment",
+      "youth"
+    ],
     "link": "https://en.wikipedia.org/wiki/Earth_Day",
+    "topic": "first Earth Day 1970",
     "checked": false
   },
   {
     "id": "eight-hour-strike",
     "date": "1886-05-01",
     "story": "Hundreds of thousands of U.S. workers went on strike for an eight-hour workday. The slogan: eight hours for work, eight hours for rest, eight hours for what we will. Most of the world still marks May Day for it. The U.S. moved its labor holiday to September. Awkward.",
-    "tags": ["labor"],
+    "tags": [
+      "labor"
+    ],
     "link": "https://en.wikipedia.org/wiki/Eight-hour_day",
+    "topic": "eight-hour day strike 1886",
     "checked": false
   },
   {
     "id": "freedom-rides",
     "date": "1961-05-04",
     "story": "Thirteen Freedom Riders boarded buses in Washington, D.C., heading south to test whether bus terminals would obey the Supreme Court's desegregation rulings. They knew roughly what was waiting for them. They bought tickets anyway.",
-    "tags": ["civil-rights", "transit"],
+    "tags": [
+      "civil-rights",
+      "transit"
+    ],
     "link": "https://en.wikipedia.org/wiki/Freedom_Riders",
+    "topic": "Freedom Riders",
     "checked": false
   },
   {
     "id": "loving-v-virginia",
     "date": "1967-06-12",
     "story": "The Supreme Court struck down bans on interracial marriage in Loving v. Virginia. Richard and Mildred Loving weren't trying to be activists. They just wanted to live at home together. Richard's message to the court, more or less: tell them I love my wife.",
-    "tags": ["civil-rights", "love"],
+    "tags": [
+      "civil-rights",
+      "love"
+    ],
     "link": "https://en.wikipedia.org/wiki/Loving_v._Virginia",
+    "topic": "Loving v. Virginia",
     "checked": false
   },
   {
     "id": "seneca-falls",
     "date": "1848-07-19",
     "story": "The Seneca Falls Convention opened. The most radical idea on the table? Women voting. It was so radical that some of the organizers flinched. Frederick Douglass stood up and argued for it, and it passed. Sometimes the boldest line in the draft is the one that matters.",
-    "tags": ["women", "voting"],
+    "tags": [
+      "women",
+      "voting"
+    ],
     "link": "https://en.wikipedia.org/wiki/Seneca_Falls_Convention",
+    "topic": "Seneca Falls Convention",
     "checked": false
   },
   {
     "id": "harry-burn",
     "date": "1920-08-18",
     "story": "The 19th Amendment came down to one vote in Tennessee: 24-year-old legislator Harry Burn, who was expected to vote no. In his pocket was a letter from his mom telling him to be a good boy and vote for suffrage. He did. Call your mother.",
-    "tags": ["women", "voting"],
+    "tags": [
+      "women",
+      "voting"
+    ],
     "link": "https://en.wikipedia.org/wiki/Harry_T._Burn",
+    "topic": "Harry Burn 19th Amendment",
     "checked": false
   },
   {
     "id": "bayard-rustin",
     "date": "1963-08-28",
     "story": "About 250,000 people showed up to the March on Washington, and someone had to plan the buses, the marshals and, yes, the portable toilets. That someone was Bayard Rustin: openly gay, relentlessly organized, and the march's chief planner. Dreams need logistics.",
-    "tags": ["civil-rights", "lgbtq"],
+    "tags": [
+      "civil-rights",
+      "lgbtq"
+    ],
     "link": "https://en.wikipedia.org/wiki/Bayard_Rustin",
+    "topic": "Bayard Rustin",
     "checked": false
   },
   {
     "id": "delano-grape-strike",
     "date": "1965-09-08",
     "story": "Filipino farmworkers led by Larry Itliong walked out of the grape fields in Delano, California. Then Itliong made the cunning move: he asked César Chávez's mostly Mexican American union to join them instead of compete. Five years of strikes and boycotts later, the growers signed.",
-    "tags": ["labor", "immigrant"],
+    "tags": [
+      "labor",
+      "immigrant"
+    ],
     "link": "https://en.wikipedia.org/wiki/Delano_grape_strike",
+    "topic": "Delano grape strike Larry Itliong",
     "checked": false
   },
   {
     "id": "new-zealand-suffrage",
     "date": "1893-09-19",
     "story": "New Zealand became the first self-governing country to give women the vote. Kate Sheppard's final petition was so long that it was unrolled across the floor of Parliament. Bring receipts. Bring very, very long receipts.",
-    "tags": ["women", "voting", "global"],
+    "tags": [
+      "women",
+      "voting",
+      "global"
+    ],
     "link": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand",
+    "topic": "Kate Sheppard New Zealand suffrage",
     "checked": false
   },
   {
     "id": "silent-spring",
     "date": "1962-09-27",
     "story": "Rachel Carson published Silent Spring, showing how pesticides like DDT were poisoning birds, water and people. Chemical companies called her hysterical. Within a decade the U.S. had an EPA and DDT was banned for farm use. Turns out, she was just early.",
-    "tags": ["environment"],
+    "tags": [
+      "environment"
+    ],
     "link": "https://en.wikipedia.org/wiki/Silent_Spring",
+    "topic": "Rachel Carson Silent Spring",
     "checked": false
   },
   {
     "id": "immigration-act-1965",
     "date": "1965-10-03",
     "story": "President Johnson signed the Immigration and Nationality Act at the foot of the Statue of Liberty, scrapping quotas that had favored Northern Europeans for decades. The setting was not subtle. Neither was the effect: it reshaped who gets to become American.",
-    "tags": ["immigrant"],
+    "tags": [
+      "immigrant"
+    ],
     "link": "https://en.wikipedia.org/wiki/Immigration_and_Nationality_Act_of_1965",
+    "topic": "Immigration and Nationality Act of 1965",
     "checked": false
   },
   {
     "id": "iceland-womens-day-off",
     "date": "1975-10-24",
     "story": "About 90% of Iceland's women took the day off: no jobs, no cooking, no childcare. Dads hauled kids to the office, and shops reportedly ran out of sausages, the easiest thing to cook. Five years later, Iceland elected the world's first democratically elected female president.",
-    "tags": ["women", "labor", "global"],
+    "tags": [
+      "women",
+      "labor",
+      "global"
+    ],
     "link": "https://en.wikipedia.org/wiki/1975_Icelandic_women%27s_strike",
+    "topic": "Iceland women's day off 1975",
     "checked": false
   },
   {
     "id": "korematsu-vacated",
     "date": "1983-11-10",
     "story": "Fred Korematsu had been convicted for refusing to report to a Japanese American internment camp in WWII. Nearly 40 years later, a federal judge threw out his conviction after lawyers found the government had hidden evidence. Long game: won.",
-    "tags": ["civil-rights", "immigrant"],
+    "tags": [
+      "civil-rights",
+      "immigrant"
+    ],
     "link": "https://en.wikipedia.org/wiki/Fred_Korematsu",
+    "topic": "Fred Korematsu",
     "checked": false
   },
   {
     "id": "ruby-bridges",
     "date": "1960-11-14",
     "story": "Six-year-old Ruby Bridges walked into William Frantz Elementary in New Orleans, escorted by federal marshals. Most white parents pulled their kids out, so she spent the year as a class of one with her teacher, Barbara Henry. She showed up anyway. Every day.",
-    "tags": ["education", "civil-rights", "youth"],
+    "tags": [
+      "education",
+      "civil-rights",
+      "youth"
+    ],
     "link": "https://en.wikipedia.org/wiki/Ruby_Bridges",
+    "topic": "Ruby Bridges",
     "checked": false
   },
   {
     "id": "13th-amendment",
     "date": "1865-12-06",
     "story": "Georgia ratified the 13th Amendment, giving it the three-quarters of states it needed to abolish slavery in the U.S. Juneteenth gets the party. December 6 holds the paperwork.",
-    "tags": ["civil-rights"],
+    "tags": [
+      "civil-rights"
+    ],
     "link": "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution",
+    "topic": "Thirteenth Amendment",
     "checked": false
   },
   {
     "id": "wyoming-suffrage",
     "date": "1869-12-10",
     "story": "Wyoming Territory gave women the right to vote, 50 years before the 19th Amendment. Part principle, part marketing: with roughly six men for every woman out there, lawmakers figured it couldn't hurt to advertise. Progress doesn't always arrive with pure motives. Take it anyway.",
-    "tags": ["women", "voting"],
+    "tags": [
+      "women",
+      "voting"
+    ],
     "link": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_the_United_States",
+    "topic": "Wyoming women's suffrage 1869",
     "checked": false
   },
   {
     "id": "udhr",
     "date": "1948-12-10",
     "story": "The UN adopted the Universal Declaration of Human Rights, drafted by a committee chaired by Eleanor Roosevelt. She ran sessions so long that, as the story goes, one delegate begged her to remember the human rights of the drafters.",
-    "tags": ["human-rights", "global"],
+    "tags": [
+      "human-rights",
+      "global"
+    ],
     "link": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights",
+    "topic": "Universal Declaration of Human Rights",
     "checked": false
   },
   {
     "id": "bill-of-rights",
     "date": "1791-12-15",
     "story": "The Bill of Rights was ratified. It exists because a bunch of skeptics wouldn't stop complaining that the Constitution didn't protect individual rights, and they refused to drop it. Never underestimate the power of persistent complaining. Weaponize your group chat.",
-    "tags": ["democracy"],
+    "tags": [
+      "democracy"
+    ],
     "link": "https://en.wikipedia.org/wiki/United_States_Bill_of_Rights",
+    "topic": "Bill of Rights",
     "checked": false
   },
   {
     "id": "montgomery-buses-integrated",
     "date": "1956-12-21",
     "story": "After 381 days of walking, carpooling and out-stubborning the city, Montgomery's Black residents rode integrated buses. The boycott's secret engine was a volunteer carpool network so well run it worked like a private taxi service. Movements run on spreadsheets too.",
-    "tags": ["civil-rights", "transit"],
+    "tags": [
+      "civil-rights",
+      "transit"
+    ],
     "link": "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
+    "topic": "Montgomery bus boycott",
     "checked": false
   }
 ]
